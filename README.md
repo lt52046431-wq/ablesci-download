@@ -34,3 +34,7 @@ PDF 默认保存到当前任务的 `outputs/literature-downloads/`。发布求�
 ## 许可证
 
 [MIT](LICENSE)
+
+## 共同作者
+
+kunleizhu
