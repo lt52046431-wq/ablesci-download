@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研通文献下载"
+  short_description: "通过科研通查询和下载论文，按清单批量发布求助、核对附件和采纳"
+  default_prompt: "用 $ablesci-download 通过科研通下载我指定的论文，并告诉我 PDF 保存在哪里。"
